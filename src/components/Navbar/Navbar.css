@@ -1,0 +1,60 @@
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  background: linear-gradient(180deg, rgba(10,14,20,0.45), rgba(10,14,20,0.25));
+  padding: 12px 0;
+ 
+}
+
+.nav-inner{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+   
+}
+.brand{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+.logo{
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.title{
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    font-size: 18px;
+}
+.nav-actions{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.nav-link{
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 600;
+}
+.small-btn{
+    padding: 8px 12px;
+    font-size: 14px;
+}
+.profile{
+    display: flex;
+    gap: 10px;
+    align-self: center;
+}
+
+.profile span.username {
+  font-weight: 600;
+  color: #e6eef6;
+  letter-spacing: 0.2px;
+  text-transform: capitalize;
+}

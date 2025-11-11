@@ -1,0 +1,29 @@
+.post-car{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height:140px;
+}
+.post-head{
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+    gap:10px;
+}
+.post-title{
+    font-size: 18px;
+    font-weight:700;
+}
+.post-actions{
+    display: flex;
+    gap:8px;
+    align-items: center;
+}
+.post-body{
+    color: var(--muted);
+}
+.post-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

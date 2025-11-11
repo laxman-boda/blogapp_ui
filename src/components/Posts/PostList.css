@@ -1,0 +1,33 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 28px;
+}
+.hero-left h1{
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: -0.3px;
+}
+.hero-right{
+    width: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-graphic{
+    width: 120px;
+    height: 120px;
+    border-radius: 22px;
+    background: conic-gradient(from 270deg at 50% 50%, #7b61ff,#ff6b6b, #ffd36b,#7b61ff);
+    filter: blur(18px);
+    transform: rotate(14deg) scale(1.02);
+    box-shadow: 0 18px 60px rgba(123, 97, 255, 0.12);
+}
+.posts-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 18px;
+    margin-top: 8px;
+}

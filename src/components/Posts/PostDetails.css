@@ -1,0 +1,19 @@
+.post-detail{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.post-detail-head h2{ 
+    font-size: 26px;
+    margin-bottom: 0;
+}
+.post-detail-content{
+    line-height: 1.6;
+    color: var(--muted);
+}
+.post-detail-footer{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: center;
+}

@@ -1,0 +1,24 @@
+.like-wrap{
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 700;
+    color: var(--muted);
+}
+.like-wrap svg{
+    width: 16px;
+    height: 16px;
+    transform-origin: center;
+    transition: transform .18s ease, color .18s ease;;
+}
+.like-wrap.liked{
+    color: #ff6b6b;
+    filter: drop-shadow(0 6px 18px rgba(255,107,107,0.12));
+}
+.like-wrap.like-wrap svg{
+    transform: scale(1.12);
+}
+.like-count{
+    font-size: 13px;
+    color: inherit;
+}

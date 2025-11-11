@@ -1,0 +1,35 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #6EE7B7,#3B82F6);
+    color: white;
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.2);
+}
+.brand{
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+}
+.btn{
+    margin-left: 0.5rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 0;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn .ghost{
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+.nav-user{
+    margin-right: 0.5rem;
+    font-weight: 600;
+    opacity: 0.95;
+}

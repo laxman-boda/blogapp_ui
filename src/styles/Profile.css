@@ -1,0 +1,106 @@
+.profile-container{
+    max-width: 850px;
+    margin: 2rem auto;
+    background: rgba(255, 255, 255, 0.85);
+    /* backdrop-filter: blur(12px); */
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(59, 130, 246, 0.15);
+    animation: fadeIn 0.7s ease;
+}
+.profile-header{
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+.profile-avatar{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #3b82f6;
+    background: white;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+    transition: transform 0.3s ease;
+}
+.profile-avatar:hover{
+    transform: scale(1.08);
+}
+.profile-info h2{
+    font-size: 1.8rem;
+    margin: 0;
+    color: #1e3a8a;
+}
+.profile-info p{
+    color: #6b7280;
+    font-size: 1rem;
+    margin-top: 0.3rem;
+}
+.profile-divider{
+    height: 1px;
+    background: linear-gradient(90deg,#3b82f6, #06b6d4);
+    opacity: 0.5;
+    margin: 1.5rem 0;
+}
+.profile-subtitle{
+    color: #1d4ed8;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+.profile-posts{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+@media (max-width:768px) {
+    .profile-posts{
+        grid-template-columns: 1fr;
+    } 
+}
+.profile-post{
+    background: linear-gradient(180deg,#ffffff,#6585a5);
+    border: 1px solid #e5e7eb;
+    padding: 1.2rem;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.06);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.profile-post:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.15);
+}
+.profile-post h4{
+    margin: 0 0 0.4rem;
+    color: #111827;
+}
+.profile-post p{
+    color: #374151;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+}
+.profile-post-meta{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+.no-posts{
+    text-align: center;
+    color: #9ca3af;
+    margin-top: 1rem;
+    font-style: italic;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    } 
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

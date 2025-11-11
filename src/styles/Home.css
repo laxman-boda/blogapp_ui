@@ -1,0 +1,27 @@
+.home-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 0 1rem;
+}
+.home-main{
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+.home-sidebar{
+    position: sticky;
+    top: 1rem;
+}
+.welcome-card{
+    background: linear-gradient(135deg,#93c5fd,#a5f3fc);
+    padding: 1.5rem;
+    border-radius: 14px;
+    color: #0f172a;
+    box-shadow: 0 6px 12px rgba(59, 130, 246, 0.2);
+}
+.welcome-card h3{
+    margin-bottom: 0.5rem;
+}
