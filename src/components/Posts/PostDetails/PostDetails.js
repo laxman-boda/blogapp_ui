@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import api from "../../api";
+import api from "../../../api";
 import "./PostDetails.css";
 import { motion } from "framer-motion";
-import { timeAgo } from "../../utils/Format";
-import CommentList from "../Comments/CommentList";
-import LikeButton from "../UI/LikeButton";
+import { timeAgo } from "../../../utils/Format";
+import CommentList from "../../Comments/CommentList";
+import LikeButton from "../../UI/LikeButton";
 
 export default function PostDetail() {
   const { id } = useParams();

@@ -1,13 +1,13 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import {motion} from 'framer-motion';
-import PostList from "./components/Posts/PostList";
-import Login from './components/Auth/Login';
-import Register from './components/Auth/Register';
+import PostList from "./components/Posts/PostList/PostList";
+import Login from './components/Auth/Login/Login';
+import Register from './components/Auth/Register/Register';
 import "./styles/global.css";
 import ProtectedRoutes from "../src/ProtectedRoutes";
-import PostEditor from "./components/Posts/PostEditor";
-import PostDetail from "./components/Posts/PostDetails";
+import PostEditor from "./components/Posts/PostEditor/PostEditor";
+import PostDetail from "./components/Posts/PostDetails/PostDetails";
 
 
 function App() {

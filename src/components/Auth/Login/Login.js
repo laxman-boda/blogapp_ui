@@ -2,7 +2,7 @@ import React, { use, useState } from "react";
 import {motion} from 'framer-motion';
 import { Link, useNavigate } from "react-router-dom";
 import "./Login.css";
-import api from "../../api";
+import api from "../../../api";
 
 export default function Login(){
     const [username, setUsername] = useState();

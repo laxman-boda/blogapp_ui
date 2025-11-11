@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Link, useNavigate } from "react-router-dom";
-import api from '../../api';
-import "./Login.css";
+import api from '../../../api';
+import "../Login/Login.css";
 
 export default function Register(){
     const [form,setForm] = useState({username:"",email:"",password:"",fullname:""});

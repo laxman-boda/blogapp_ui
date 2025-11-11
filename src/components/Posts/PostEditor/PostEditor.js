@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import "./PostEditor.css";
 import { useNavigate } from "react-router-dom";
-import api from "../../api";
+import api from "../../../api";
 
 export default function PostEditor(){
     const[title,setTitle] = useState("");

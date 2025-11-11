@@ -1,9 +1,9 @@
 import React from "react";
 import { motion } from "framer-motion";
 import './PostCard.css';
-import LikeButton from "../UI/LikeButton";
-import api from "../../api";
-import {timeAgo} from '../../utils/Format'
+import LikeButton from "../../UI/LikeButton";
+import api from "../../../api";
+import {timeAgo} from '../../../utils/Format'
 
 export default function PostCard({ post, onDelete = ()=>{} }){
     console.log("----post----",post)

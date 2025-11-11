@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import PostCard from "../Posts/PostCard";
+import PostCard from "../PostCard/PostCard";
 import './PostList.css';
-import api from "../../api";
+import api from "../../../api";
 
 
 export default function PostList() {
